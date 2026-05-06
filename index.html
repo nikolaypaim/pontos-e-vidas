@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Score and Lives</title>
+    <link rel="shortcut icon" href="https://i.postimg.cc/4dhf2XcR/favicon.png" type="image/png">
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+            background-color: #f4f4f4;
+        }
+
+        .container{
+            margin-top: 50px;
+        }
+
+        .score, .lives{
+            font-size: 24px;
+            margin: 20px 0;
+        }
+
+        button{
+            font-size: 18px;
+            padding: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="score">Pontuação: <span id="score">0</span></div>
+        <div class="lives">Vidas: <span id="lives">3</span></div>
+        <button onclick="addPoint()">Ganhar Ponto</button>
+        <button onclick="losePoint()">Perder Ponto</button>
+        <button onclick="bonus()">Bônus de Pontos</button>
+        <button onclick="resetGame()">Resetar Jogo</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
